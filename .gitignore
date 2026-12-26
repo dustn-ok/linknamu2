@@ -42,3 +42,6 @@ next-env.d.ts
 
 # wireframe (contains personal info)
 wireframe.png
+
+# local tool state
+.omc/

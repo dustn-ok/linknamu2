@@ -1,7 +1,7 @@
 import LinkCard from "@/components/LinkCard";
 import Profile from "@/components/Profile";
 
-// 임시 값: 실제 사진과 링크로 교체하세요.
+// 사진은 임시 값: 실제 사진으로 교체하세요.
 const profile = {
   name: "책 쓰는 사서 연수",
   bio: "한국 최강 바이브코더",
@@ -9,9 +9,9 @@ const profile = {
 };
 
 const links = [
-  { title: "블로그", url: "https://example.com/blog" },
-  { title: "인스타그램", url: "https://example.com/instagram" },
-  { title: "GitHub", url: "https://example.com/github" },
+  { title: "GitHub", url: "https://github.com/dustn-ok" },
+  { title: "유튜브", url: "https://www.youtube.com/@%EC%B1%85%EB%AC%B8%EC%9E%A5" },
+  { title: "블로그", url: "https://blog.naver.com/bandal2009" },
 ];
 
 export default function Home() {
