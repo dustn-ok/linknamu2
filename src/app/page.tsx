@@ -1,11 +1,10 @@
 import LinkCard from "@/components/LinkCard";
 import Profile from "@/components/Profile";
 
-// 사진은 임시 값: 실제 사진으로 교체하세요.
 const profile = {
   name: "책 쓰는 사서 연수",
   bio: "한국 최강 바이브코더",
-  photo: "/profile.svg",
+  photo: "/profile.jpg",
 };
 
 const links = [
